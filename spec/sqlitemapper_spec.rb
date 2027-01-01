@@ -32,7 +32,7 @@ class SQLFixture
         File.open(real_path,"w") do |f|
             f << mapped_path
         end
-        @db.execute "insert into files values ( ?, ? )", real_path,mapped_path
+        @db.execute "insert into files values ( ?, ? )", [real_path, mapped_path]
     end
 
     def unpathmap(mapped_path)
