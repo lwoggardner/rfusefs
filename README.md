@@ -21,7 +21,7 @@ RFuseFS is api compatible with FuseFS (0.7.0)
 ## REQUIREMENTS:
 
 *   FUSE (http://fuse.sourceforge.net) (>= 2.8) or MACFuse
-*   Ruby (>= 2.7)
+*   Ruby (>= 3.3)
 *   rfuse (~> 2.0)
 
 ## ~~DEVELOPERS~~~
