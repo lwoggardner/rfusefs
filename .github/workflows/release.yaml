@@ -25,13 +25,13 @@ jobs:
     env:
       GIT_REF: ${{ inputs.ref || github.ref }}
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
         with:
           ref: ${{ env.GIT_REF }}
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: 2.7
+          ruby-version: '3.4'
           bundler-cache: true
       - name: Setup Credentials
         run: |

@@ -5,7 +5,7 @@ name: Release Please
 on:
   push:
     branches: # Only run on main
-      - main
+      - master
       - release-please-action # For testing the action
 jobs:
   release-please:
@@ -30,7 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     if: ${{fromJSON(needs.release-please.outputs.json).release_created}}
     steps:
-      - uses: actions/checkout@v3 # TODO: when we protect main, we'll need pass a PAT secret that allows direct push
+      - uses: actions/checkout@v7 # TODO: when we protect main, we'll need pass a PAT secret that allows direct push
       - name: Patch Bump
         run: ".github/scripts/patch_bump.sh ${FROM_VERSION} ${VERSION_FILE}"
         env:
