@@ -18,7 +18,7 @@ Gem::Specification.new do |s|
 
   s.required_ruby_version = '>= 3.3'
 
-  s.add_dependency("rfuse", "~> 2.0")
+  s.add_dependency("rfuse", "~> 2.1", ">= 2.1.1")
   s.add_development_dependency("rake")
   s.add_development_dependency("rspec","~> 3")
   s.add_development_dependency("yard")
