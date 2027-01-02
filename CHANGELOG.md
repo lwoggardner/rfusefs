@@ -1,3 +1,17 @@
+# Changelog
+
+## [2.1.0](https://github.com/lwoggardner/rfusefs/compare/v2.0.0...v2.1.0) (2027-01-02)
+
+
+### Features
+
+* support Ruby 3.3 to 4.1 with rfuse 2.1 and ffi-libfuse 0.5 ([6450c29](https://github.com/lwoggardner/rfusefs/commit/6450c290ee1402d92f47b304ea40ef3db8433181))
+
+
+### Bug Fixes
+
+* require rfuse &gt;= 2.1.1 ([5540d41](https://github.com/lwoggardner/rfusefs/commit/5540d41cabf846c44151ac985967d6ab89641e77))
+
 2.0.1 / ?
 ---------------
 
@@ -49,4 +63,3 @@
   * new "times" api for including atime,mtime,ctime in stat results
   * metadir allow mv directories
   * includes PathMapperFS
-
